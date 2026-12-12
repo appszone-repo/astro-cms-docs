@@ -1,0 +1,87 @@
+{
+  "title": "GitHub App",
+  "sections": [
+    {
+      "id": "s_9d8735",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Run the admin",
+        "title": "GitHub App",
+        "text": "Created once by the super admin. It lets every site admin connect GitHub without handling tokens."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_94b7d8",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Create the app",
+        "body": "<ol><li>Set APP_URL in .env to the address people use to open the admin.</li><li>Sign in as super admin and open <strong>GitHub App</strong>.</li><li>Choose <strong>Create GitHub App</strong> and confirm on GitHub.</li></ol><p>The credentials come back automatically and are stored encrypted.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "create-the-app"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_c1a213",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Permissions it asks for",
+        "body": "<ul><li>Contents, pull requests and workflows: read and write</li><li>Administration: read and write, to create repositories from Setup</li><li>Actions and metadata: read</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "permissions-it-asks-for"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_ad50e0",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Without an app",
+        "body": "<p>An admin can paste a fine-grained personal access token under <strong>Advanced</strong> in Setup. It needs contents, pull requests and workflows (read and write) and actions (read).</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "without-an-app"
+          }
+        }
+      }
+    }
+  ]
+}

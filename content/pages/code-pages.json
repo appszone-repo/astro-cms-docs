@@ -1,0 +1,133 @@
+{
+  "title": "Code pages",
+  "sections": [
+    {
+      "id": "s_844807",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Build with code",
+        "title": "Code pages",
+        "text": "Write a page by hand when blocks are not enough, and keep its content editable."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_4e4337",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "1. Put the content in a data file",
+        "body": "<p>Texts, links and images go into JSON, not into the markup.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "1-put-the-content-in-a-data-file"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_247810",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "content/data/team.json",
+        "code": "{\n  \"title\": \"Our team\"\n}"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_3dda69",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "2. Write the page",
+        "body": "<p>Render inside BaseLayout and print each value through the helper.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "2-write-the-page"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_2d4668",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "src/pages/team.astro",
+        "code": "---\nimport data from '../../content/data/team.json';\nimport { createCms } from '../cms/attrs';\nimport BaseLayout from '../layouts/BaseLayout.astro';\n\nconst cms = createCms(data);\n---\n\n<BaseLayout file=\"content/data/team.json\" title=\"Team\">\n  <h1 {...cms.field('title', 'text')}>{cms.text('title')}</h1>\n</BaseLayout>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_c23428",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "3. Add its SEO file",
+        "body": "<p>Create content/seo/team.json. Never write title, meta or link tags in the page itself; the check refuses them.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "3-add-its-seo-file"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_3b34ca",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "info",
+        "title": "Hard-coded text",
+        "body": "<p>Text written directly in the markup cannot be changed in the visual editor.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

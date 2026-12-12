@@ -1,0 +1,65 @@
+{
+  "title": "Team and roles",
+  "sections": [
+    {
+      "id": "s_228886",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Run the admin",
+        "title": "Team and roles",
+        "text": "Who can edit, who can publish and who runs the platform."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_890f70",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Roles",
+        "body": "<ul><li><strong>Super admin</strong>: creates the GitHub App, manages users and opens or closes registration.</li><li><strong>Admin</strong>: runs one site, including its setup, settings and team. Can also edit and publish.</li><li><strong>Editor</strong>: edits pages, SEO and media, and publishes.</li><li><strong>Author</strong>: edits pages and media and submits for review. Cannot publish or change head tags.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "roles"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_055572",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Add a member",
+        "body": "<p>Open <strong>Team</strong>, enter a name, an email address and a role. The admin shows a temporary password once; pass it on safely. The new member can change it under their profile.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "add-a-member"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Review and publish",
+  "description": "Drafts stay private until you publish. Every publish is one pull request with its own history.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

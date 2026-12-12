@@ -1,0 +1,109 @@
+{
+  "title": "Review and publish",
+  "sections": [
+    {
+      "id": "s_e8c19a",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Edit your site",
+        "title": "Review and publish",
+        "text": "Drafts stay private until you publish. Every publish is one pull request with its own history."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_746f20",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Save, submit, publish",
+        "body": "<ul><li><strong>Save</strong> keeps the draft in the admin. Edits are also saved automatically.</li><li><strong>Submit</strong> creates a branch and a pull request, so others can review and checks can run.</li><li><strong>Publish</strong> merges the change into the live branch and your site is deployed.</li></ul><p>Authors see <strong>Submit for review</strong>. An editor or admin publishes their work.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "save-submit-publish"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_6bdfa4",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "See what changed",
+        "body": "<p><strong>Changes</strong> lists the files in the current change set and the history of earlier ones. You can discard a change set that you no longer want.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "see-what-changed"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_3f8cc9",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Checks before publishing",
+        "body": "<p>Two switches under <strong>Settings</strong> control this:</p><ul><li><strong>Run the CMS checks on GitHub Actions</strong> validates the content and test-builds every change.</li><li><strong>Wait for checks before publishing</strong> blocks a publish until all checks have passed.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "checks-before-publishing"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_b1b994",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "When someone else changed the same file",
+        "body": "<p>If the live branch moved on and your change conflicts with it, choose <strong>Rebuild from main</strong>. Your files are committed again on top of the current live version.</p><p>Your version of those files wins, so look at what the other person changed first.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "when-someone-else-changed-the-same-file"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "groups": [
+    {
+      "title": "Start here",
+      "links": [
+        {
+          "text": "How it works",
+          "href": "/introduction",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Set up a site",
+          "href": "/set-up-a-site",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    },
+    {
+      "title": "Edit your site",
+      "links": [
+        {
+          "text": "Visual editor",
+          "href": "/visual-editor",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Pages, header and theme",
+          "href": "/pages-and-theme",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "SEO and structured data",
+          "href": "/seo",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Media",
+          "href": "/media",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Review and publish",
+          "href": "/publishing",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    },
+    {
+      "title": "Put it online",
+      "links": [
+        {
+          "text": "Netlify, Vercel, Cloudflare Pages",
+          "href": "/deploy-hosting-platform",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Your own server (SSH)",
+          "href": "/deploy-ssh",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Shared hosting (FTP)",
+          "href": "/deploy-ftp",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    },
+    {
+      "title": "Build with code",
+      "links": [
+        {
+          "text": "Starter kit",
+          "href": "/starter-kit",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Add a block",
+          "href": "/add-a-block",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Code pages",
+          "href": "/code-pages",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    },
+    {
+      "title": "Run the admin",
+      "links": [
+        {
+          "text": "Install the admin",
+          "href": "/install-the-admin",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Install on cPanel",
+          "href": "/install-on-cpanel",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "GitHub App",
+          "href": "/github-app",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Team and roles",
+          "href": "/team-and-roles",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Repositories and GitHub accounts",
+          "href": "/repositories-and-accounts",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ]
+}

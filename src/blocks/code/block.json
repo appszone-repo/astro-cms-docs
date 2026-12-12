@@ -1,0 +1,13 @@
+{
+  "type": "code",
+  "label": "Code",
+  "description": "Command or file content, shown exactly as typed.",
+  "icon": "code",
+  "variants": [{ "name": "default", "label": "Default" }],
+  "fields": [
+    { "name": "title", "type": "text", "label": "File name or label" },
+    { "name": "code", "type": "textarea", "label": "Code", "required": true }
+  ],
+  "defaults": { "title": "Terminal", "code": "npm run dev" },
+  "defaultStyle": { "background": "default", "paddingY": "none", "align": "left" }
+}

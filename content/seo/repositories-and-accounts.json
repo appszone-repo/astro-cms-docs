@@ -1,0 +1,23 @@
+{
+  "title": "Repositories and GitHub accounts",
+  "description": "Why a repository can be taken, what others can see, and how to reconnect or start over.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

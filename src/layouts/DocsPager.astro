@@ -1,0 +1,18 @@
+---
+/** Previous / next links; they follow the order of the documentation menu. */
+import Icon from '../cms/Icon.astro';
+import { docsPage } from './docs-nav';
+
+interface Props {
+  route: string;
+}
+
+const { previous, next } = docsPage(Astro.props.route) ?? {};
+---
+
+<nav class="cms-container pt-6 pb-20" aria-label="Previous and next page">
+  <div class="flex flex-wrap justify-between gap-4 border-t border-line pt-6 font-medium">
+    {previous && <a href={previous.href} rel="prev" class="inline-flex items-center gap-2 hover:text-primary"><Icon name="arrow-left" class="size-4" />{previous.text}</a>}
+    {next && <a href={next.href} rel="next" class="ml-auto inline-flex items-center gap-2 hover:text-primary">{next.text}<Icon name="arrow-right" class="size-4" /></a>}
+  </div>
+</nav>

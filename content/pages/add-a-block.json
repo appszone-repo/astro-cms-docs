@@ -1,0 +1,155 @@
+{
+  "title": "Add a block",
+  "sections": [
+    {
+      "id": "s_2a3dc5",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Build with code",
+        "title": "Add a block",
+        "text": "A block is a folder with two files. The admin finds it by itself and builds the form from its definition."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_f86dcc",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "1. Describe the fields",
+        "body": "<p>The type must equal the folder name. Defaults must fill every required field.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "1-describe-the-fields"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_3dc01a",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "src/blocks/notice/block.json",
+        "code": "{\n  \"type\": \"notice\",\n  \"label\": \"Notice\",\n  \"description\": \"Short announcement with a link.\",\n  \"icon\": \"megaphone\",\n  \"variants\": [{ \"name\": \"default\", \"label\": \"Default\" }],\n  \"fields\": [\n    { \"name\": \"title\", \"type\": \"text\", \"label\": \"Title\", \"required\": true },\n    { \"name\": \"cta\", \"type\": \"link\", \"label\": \"Link\" }\n  ],\n  \"defaults\": {\n    \"title\": \"We are open on Sunday\",\n    \"cta\": { \"text\": \"Opening hours\", \"href\": \"/contact\" }\n  },\n  \"defaultStyle\": { \"background\": \"surface\", \"paddingY\": \"sm\", \"align\": \"center\" }\n}"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_0564d2",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "2. Render them",
+        "body": "<p>Every field goes through a cms helper. The helper adds the attributes that the visual editor needs.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "2-render-them"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_81fffb",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "src/blocks/notice/Block.astro",
+        "code": "---\nimport type { BlockProps } from '../../cms/registry';\n\nconst { cms } = Astro.props as BlockProps;\n---\n\n<h2 {...cms.field('props.title', 'text', { class: 'heading' })}>{cms.text('props.title')}</h2>\n<a {...cms.field('props.cta', 'link', { class: 'btn btn-primary mt-4' })}>\n  <span data-cms-text>{cms.text('props.cta.text')}</span>\n</a>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_6910f8",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Field types",
+        "body": "<p>text, textarea, richtext, number, boolean, select, link, image, list and group.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "field-types"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_2f0213",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Rules that keep it editable",
+        "body": "<ul><li>Never wrap a field in a condition. Render it always; the helper hides it when it is empty.</li><li>Pass classes through the helper.</li><li>Use theme classes such as text-muted or bg-surface, not fixed colors.</li><li>Give every list at least one default item.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "rules-that-keep-it-editable"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_673522",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "info",
+        "title": "It appears after the next deploy",
+        "body": "<p>The editor reads the available blocks from your running site. Publish the new block first, then add it to pages.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

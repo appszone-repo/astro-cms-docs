@@ -1,0 +1,147 @@
+{
+  "title": "Visual editor",
+  "sections": [
+    {
+      "id": "s_30c22d",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Edit your site",
+        "title": "Visual editor",
+        "text": "Click anything on the page, change it in the sidebar or type directly, and see the result at once."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_f9815d",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Open a page",
+        "body": "<p>Go to <strong>Pages</strong> and open a page in the visual editor. You can switch pages and preview sizes from the top bar.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "open-a-page"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_b621a6",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Edit content",
+        "body": "<ul><li>Click an element to select it. Its fields appear in the sidebar.</li><li>Double-click a text to type on the page itself.</li><li>Undo and redo from the top bar or the keyboard.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "edit-content"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_e6eb7f",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "The four tabs",
+        "body": "<ul><li><strong>Content</strong>: text, links, images and list items.</li><li><strong>Style</strong>: background, spacing, alignment, text color and size. The choices come from your theme, so the design stays consistent.</li><li><strong>Attributes</strong>: HTML attributes such as title, rel, id and aria labels.</li><li><strong>SEO</strong>: the search and sharing settings of the page.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "the-four-tabs"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_42b233",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Work with sections",
+        "body": "<p>A page is a list of sections. Add one from the block library, then move, duplicate or delete it from the sidebar.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "work-with-sections"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_5fc8b1",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Keyboard shortcuts",
+        "body": "<ul><li><strong>Ctrl+Z</strong>: undo</li><li><strong>Shift+Ctrl+Z</strong>: redo</li><li><strong>Ctrl+S</strong>: save</li><li><strong>Ctrl+D</strong>: duplicate the section</li><li><strong>Delete</strong>: delete the section</li></ul><p>On a Mac, use Cmd instead of Ctrl.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "keyboard-shortcuts"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_b7f1df",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "triangle-alert",
+        "title": "The editor shows “No address to edit yet”",
+        "body": "<p>Add a <strong>Preview address</strong> or <strong>Live URL</strong> in Settings. The editor works on your running site, so it needs somewhere to open it.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

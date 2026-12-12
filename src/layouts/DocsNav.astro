@@ -1,0 +1,51 @@
+---
+/** Documentation menu: a sidebar on large screens, a collapsible list on small ones. */
+import { createCms, fileAttrs } from '../cms/attrs';
+import Icon from '../cms/Icon.astro';
+import { docsPage, nav, navFile } from './docs-nav';
+
+interface Props {
+  route: string;
+}
+
+const { route } = Astro.props;
+const cms = createCms(nav);
+const label = docsPage(route)?.current.text ?? '';
+const linkClass =
+  'block border-l border-line py-1.5 pl-4 text-sm text-muted transition-colors hover:text-fg aria-[current=page]:border-primary aria-[current=page]:font-semibold aria-[current=page]:text-primary';
+const views = ['mobile', 'desktop'] as const;
+---
+
+{
+  views.map((view) => {
+    const Wrapper = view === 'mobile' ? 'details' : 'div';
+    return (
+      <Wrapper class={view === 'mobile' ? 'group border-b border-line lg:hidden' : 'docs-sidebar hidden lg:block'}>
+        {view === 'mobile' && (
+          <summary class="cms-container flex cursor-pointer list-none items-center justify-between py-3.5 text-sm font-medium [&::-webkit-details-marker]:hidden">
+            <span>{label}</span>
+            <Icon name="chevron-down" class="size-4 transition-transform group-open:rotate-180" />
+          </summary>
+        )}
+        <nav aria-label="Documentation" class={view === 'mobile' ? 'cms-container pb-6' : ''} {...fileAttrs(navFile)}>
+          <div class="space-y-7" {...cms.list('groups')}>
+            {nav.groups.map((group, i) => (
+              <div {...cms.item(i)}>
+                <p {...cms.field(`groups.${i}.title`, 'text', { class: 'mb-2 text-sm font-semibold' })}>{cms.text(`groups.${i}.title`)}</p>
+                <ul {...cms.list(`groups.${i}.links`)}>
+                  {group.links.map((link, j) => (
+                    <li {...cms.item(j)}>
+                      <a {...cms.field(`groups.${i}.links.${j}`, 'link', { class: linkClass })} aria-current={link.href === route ? 'page' : undefined}>
+                        <span data-cms-text>{cms.text(`groups.${i}.links.${j}.text`)}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </nav>
+      </Wrapper>
+    );
+  })
+}

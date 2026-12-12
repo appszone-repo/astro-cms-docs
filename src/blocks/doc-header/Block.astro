@@ -1,0 +1,9 @@
+---
+import type { BlockProps } from '../../cms/registry';
+
+const { cms } = Astro.props as BlockProps;
+---
+
+<p {...cms.field('props.eyebrow', 'text', { class: 'text-sm font-semibold text-primary' })}>{cms.text('props.eyebrow')}</p>
+<h1 {...cms.field('props.title', 'text', { class: 'mt-2 text-3xl leading-tight font-bold sm:text-4xl' })}>{cms.text('props.title')}</h1>
+<p {...cms.field('props.text', 'text', { class: 'lead' })}>{cms.text('props.text')}</p>

@@ -1,0 +1,23 @@
+{
+  "title": "Code pages",
+  "description": "Write a page by hand when blocks are not enough, and keep its content editable.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Astro CMS Docs",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

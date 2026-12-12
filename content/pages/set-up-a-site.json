@@ -1,0 +1,177 @@
+{
+  "title": "Set up a site",
+  "sections": [
+    {
+      "id": "s_ee5b3c",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Start here",
+        "title": "Set up a site",
+        "text": "Connect GitHub, choose a repository, name the site and pick how it is deployed."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_403c25",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "info",
+        "title": "Before you start",
+        "body": "<p>The super admin must have created the <a href=\"/github-app\">GitHub App</a> once. You need a GitHub account.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_9e973d",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "1. Connect GitHub",
+        "body": "<p>Open <strong>Setup</strong> and choose <strong>Connect GitHub</strong>. GitHub asks which repositories the app may use. Save there, and you come back to the admin.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "1-connect-github"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_2d7fcc",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "2. Choose a repository",
+        "body": "<p>Use <strong>Create new</strong> to make a repository from the admin. Leave the name empty to get a generated one. Use <strong>Choose existing</strong> for one you already have:</p><ul><li>An <strong>empty repository</strong> gets the starter kit installed.</li><li>A <strong>repository based on the starter kit</strong> is connected as it is.</li><li><strong>Any other repository</strong> is refused, and nothing in it is changed.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "2-choose-a-repository"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_2686e2",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "3. Name the site",
+        "body": "<p>Enter the site name and the live branch, usually <strong>main</strong>. The live URL is optional: leave it empty if the site is not online yet and add it later in <strong>Settings</strong>.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "3-name-the-site"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_60185b",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "4. Choose a deployment",
+        "body": "<ul><li><a href=\"/deploy-hosting-platform\">Hosting platform deploys it</a> for Netlify, Vercel or Cloudflare Pages</li><li><a href=\"/deploy-ssh\">SSH</a> for your own server</li><li><a href=\"/deploy-ftp\">FTP / FTPS</a> for shared hosting</li><li><strong>No deployment</strong> if you build and upload the site yourself</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "4-choose-a-deployment"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_8a9296",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "5. Connect the visual editor",
+        "body": "<p>The editor opens your running site, so it needs an address: the live URL, or a separate <strong>Preview address</strong> in Settings. The site must also allow your admin to edit it. Set the address of your admin when the site is built:</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "5-connect-the-visual-editor"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_2a7263",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Build variable",
+        "code": "PUBLIC_CMS_ADMIN_ORIGINS=https://admin.example.com"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_88fdfd",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "",
+        "body": "<p>With the SSH and FTP workflows, add it as the repository variable <strong>CMS_ADMIN_ORIGINS</strong> instead. Rebuild the site after changing it.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

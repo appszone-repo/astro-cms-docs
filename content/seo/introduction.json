@@ -1,0 +1,23 @@
+{
+  "title": "How it works",
+  "description": "Astro CMS is an admin panel for websites that live in a GitHub repository. You edit visually; visitors get plain static files.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

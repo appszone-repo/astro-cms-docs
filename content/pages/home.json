@@ -1,0 +1,149 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "id": "s_885c82",
+      "type": "hero",
+      "variant": "split",
+      "props": {
+        "eyebrow": "Documentation",
+        "title": "Edit visually. Keep your site in Git.",
+        "text": "Astro CMS is an admin panel for static Astro websites. Change a page by clicking on it, and publish it as a commit in your own repository.",
+        "primaryCta": {
+          "text": "Set up a site",
+          "href": "/set-up-a-site",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        "secondaryCta": {
+          "text": "How it works",
+          "href": "/introduction",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        "image": {
+          "src": "/images/editor.svg",
+          "alt": "Illustration of the visual editor: a sidebar of fields next to a live page",
+          "title": null,
+          "width": 1200,
+          "height": 900,
+          "loading": "eager"
+        }
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "lg",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_cc4774",
+      "type": "link-cards",
+      "variant": "default",
+      "props": {
+        "title": "Find your way",
+        "text": "",
+        "items": [
+          {
+            "link": {
+              "text": "Edit pages",
+              "href": "/visual-editor",
+              "target": null,
+              "rel": null,
+              "title": null
+            },
+            "text": "Change text, images and sections on the page itself."
+          },
+          {
+            "link": {
+              "text": "Review and publish",
+              "href": "/publishing",
+              "target": null,
+              "rel": null,
+              "title": null
+            },
+            "text": "Take a draft through review to the live site."
+          },
+          {
+            "link": {
+              "text": "Put it online",
+              "href": "/deploy-hosting-platform",
+              "target": null,
+              "rel": null,
+              "title": null
+            },
+            "text": "Use Netlify, Vercel or Cloudflare Pages, or your own server."
+          },
+          {
+            "link": {
+              "text": "Build a block",
+              "href": "/add-a-block",
+              "target": null,
+              "rel": null,
+              "title": null
+            },
+            "text": "Add a new kind of section that editors can use."
+          },
+          {
+            "link": {
+              "text": "Run the admin",
+              "href": "/install-the-admin",
+              "target": null,
+              "rel": null,
+              "title": null
+            },
+            "text": "Install it on your computer or on cPanel."
+          },
+          {
+            "link": {
+              "text": "Team and roles",
+              "href": "/team-and-roles",
+              "target": null,
+              "rel": null,
+              "title": null
+            },
+            "text": "Decide who edits and who publishes."
+          }
+        ]
+      },
+      "style": {
+        "background": "surface",
+        "paddingY": "lg",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_1009ae",
+      "type": "cta",
+      "variant": "default",
+      "props": {
+        "title": "This site runs on the starter kit",
+        "text": "Every page here is a JSON file that can be edited in Astro CMS. Use the same starter for your own site.",
+        "primaryCta": {
+          "text": "Starter kit on GitHub",
+          "href": "https://github.com/appszone-repo/astro-cms-starter-kit",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        "secondaryCta": {
+          "text": "Read the guide",
+          "href": "/starter-kit",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      },
+      "style": {
+        "background": "dark",
+        "paddingY": "lg",
+        "align": "center",
+        "hideOn": []
+      }
+    }
+  ]
+}

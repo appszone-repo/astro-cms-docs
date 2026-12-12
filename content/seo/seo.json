@@ -1,0 +1,23 @@
+{
+  "title": "SEO and structured data",
+  "description": "Every page has its own title, description, sharing preview and structured data. Sensible values are filled in for you.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": null,
+  "imageAlt": null,
+  "og": {
+    "title": null,
+    "description": null,
+    "type": "article"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": null,
+  "head": []
+}

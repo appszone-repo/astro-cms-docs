@@ -1,0 +1,21 @@
+{
+  "type": "callout",
+  "label": "Callout",
+  "description": "Highlighted note, tip or warning.",
+  "icon": "info",
+  "variants": [{ "name": "default", "label": "Default" }],
+  "fields": [
+    {
+      "name": "icon", "type": "select", "label": "Icon", "format": "icon",
+      "options": [
+        { "value": "info", "label": "Note" },
+        { "value": "lightbulb", "label": "Tip" },
+        { "value": "triangle-alert", "label": "Warning" }
+      ]
+    },
+    { "name": "title", "type": "text", "label": "Title" },
+    { "name": "body", "type": "richtext", "label": "Text", "required": true }
+  ],
+  "defaults": { "icon": "info", "title": "Good to know", "body": "<p>One thing the reader should not miss.</p>" },
+  "defaultStyle": { "background": "default", "paddingY": "none", "align": "left" }
+}

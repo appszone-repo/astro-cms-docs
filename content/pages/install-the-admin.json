@@ -1,0 +1,148 @@
+{
+  "title": "Install the admin",
+  "sections": [
+    {
+      "id": "s_cd19b7",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Run the admin",
+        "title": "Install the admin",
+        "text": "The admin is a Laravel application. It needs PHP and a database, and no background processes."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_c857d1",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Requirements",
+        "body": "<ul><li>PHP 8.3 or newer</li><li>Composer, and Node.js to build the interface</li><li>SQLite for local use, MySQL in production</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "requirements"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_61c147",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Install locally",
+        "body": "<p>Run this in the folder of the admin application:</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "install-locally"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_93a653",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Terminal",
+        "code": "composer install\ncp .env.example .env\nphp artisan key:generate\ntouch database/database.sqlite\nphp artisan migrate\nnpm ci\nnpm run build\nphp artisan cms:create-super-admin\nphp artisan serve"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_7a37ca",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "",
+        "body": "<p>Open http://localhost:8000 and sign in. Continue with the <a href=\"/github-app\">GitHub App</a>.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_dbb7a4",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Media storage",
+        "body": "<p>Uploads need a Cloudflare R2 bucket with a public domain and an API token that can read and write objects:</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "media-storage"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_428d66",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": ".env",
+        "code": "R2_ACCESS_KEY_ID=\nR2_SECRET_ACCESS_KEY=\nR2_BUCKET=\nR2_ENDPOINT=https://<account-id>.r2.cloudflarestorage.com\nR2_PUBLIC_URL="
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_ea760f",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "triangle-alert",
+        "title": "Keep APP_KEY safe",
+        "body": "<p>It encrypts the GitHub tokens. If you lose it, the GitHub App credentials must be entered again and everyone has to reconnect.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

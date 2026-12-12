@@ -1,0 +1,139 @@
+{
+  "title": "Netlify, Vercel, Cloudflare Pages",
+  "sections": [
+    {
+      "id": "s_797e8c",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Put it online",
+        "title": "Netlify, Vercel, Cloudflare Pages",
+        "text": "The platform watches your repository and builds the site after every publish."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_554db1",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "In the admin",
+        "body": "<p>Choose <strong>Hosting platform deploys it</strong>. The admin adds no deploy workflow. If it added one earlier, it offers to remove it.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "in-the-admin"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_b56ea9",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "On the platform",
+        "body": "<p>Connect the repository and enter these build settings:</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "on-the-platform"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_88733b",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Build settings",
+        "code": "Build command      npm run build\nOutput directory   dist\nNode.js version    22\nProduction branch  main"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_1074b1",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Environment variables",
+        "body": "<p>Add the address of your admin so the visual editor can open the site. The site address is optional: set it if you use your own domain.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "environment-variables"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_8100bd",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Environment variables",
+        "code": "PUBLIC_CMS_ADMIN_ORIGINS=https://admin.example.com\nPUBLIC_SITE_URL=https://www.example.com"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_f05331",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Deploy status",
+        "body": "<p>After a publish the admin shows the status that the platform reports to GitHub. If nothing is reported within about ten minutes, it says so; check the platform’s own dashboard.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "deploy-status"
+          }
+        }
+      }
+    }
+  ]
+}

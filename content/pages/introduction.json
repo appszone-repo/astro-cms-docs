@@ -1,0 +1,103 @@
+{
+  "title": "How it works",
+  "sections": [
+    {
+      "id": "s_0c4a02",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Start here",
+        "title": "How it works",
+        "text": "Astro CMS is an admin panel for websites that live in a GitHub repository. You edit visually; visitors get plain static files."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_e0f6c6",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "The three parts",
+        "body": "<ul><li><strong>Your repository</strong> holds the website: Astro code, page content, SEO and theme. It belongs to you, on your GitHub account.</li><li><strong>The admin</strong> reads that repository, gives you a visual editor and writes your changes back as commits.</li><li><strong>Your hosting</strong> serves the built site. It can be your own server, shared hosting, or a platform such as Netlify, Vercel or Cloudflare Pages.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "the-three-parts"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_597d0a",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "From edit to live",
+        "body": "<ol><li>You edit a page. The change is saved as a draft in the admin, and nothing happens on GitHub yet.</li><li>You submit or publish. The admin creates a branch, commits the changed files together and opens a pull request.</li><li>Publishing merges the pull request into the live branch.</li><li>Your hosting builds the site and puts it online.</li></ol>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "from-edit-to-live"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_fa5b60",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "What stays where",
+        "body": "<p>Pages, SEO, theme and code are always in Git, so every publish has a history. The admin database only holds drafts, users, the media list and activity logs. Images and other uploads go to Cloudflare R2.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "what-stays-where"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_e3b98e",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "info",
+        "title": "One admin, one site",
+        "body": "<p>Each admin account manages one website in one repository. Its team members share that site.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "title": "Your own server (SSH)",
+  "sections": [
+    {
+      "id": "s_bf9129",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Put it online",
+        "title": "Your own server (SSH)",
+        "text": "GitHub Actions builds the site, uploads a new release and switches to it in one step."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_c5ea99",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "1. Choose SSH in the admin",
+        "body": "<p>The admin shows the workflow before it is committed. You can keep it as it is.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "1-choose-ssh-in-the-admin"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_32700c",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "2. Add the secrets",
+        "body": "<p>In the repository on GitHub, open <strong>Settings</strong>, then <strong>Secrets and variables</strong>, then <strong>Actions</strong>. Add these secrets:</p><ul><li><strong>SSH_HOST</strong>: host name or IP address</li><li><strong>SSH_USER</strong>: a user that may write to the deploy folder</li><li><strong>SSH_PRIVATE_KEY</strong>: the private key of that user</li><li><strong>DEPLOY_PATH</strong>: absolute folder for the releases</li><li><strong>SSH_PORT</strong>: only if it is not 22</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "2-add-the-secrets"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_5f082e",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "3. Add the variables",
+        "body": "<ul><li><strong>SITE_URL</strong>: public address of the site</li><li><strong>CMS_ADMIN_ORIGINS</strong>: address of your admin, so the visual editor can open the site</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "3-add-the-variables"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_1284dd",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "4. Point the web server at the current release",
+        "body": "<p>The document root must be the <strong>current</strong> folder inside the deploy path, not the deploy path itself.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "4-point-the-web-server-at-the-current-release"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_127614",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Folders on the server",
+        "code": "/var/www/site/releases/   the last five builds\n/var/www/site/current     the live one (document root)"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_ad9f06",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "info",
+        "title": "Your keys stay on GitHub",
+        "body": "<p>The admin never asks for or stores server passwords or keys.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

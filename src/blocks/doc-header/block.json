@@ -1,0 +1,14 @@
+{
+  "type": "doc-header",
+  "label": "Article header",
+  "description": "Section name, page title and summary of a documentation page.",
+  "icon": "book-open",
+  "variants": [{ "name": "default", "label": "Default" }],
+  "fields": [
+    { "name": "eyebrow", "type": "text", "label": "Section" },
+    { "name": "title", "type": "text", "label": "Title", "required": true },
+    { "name": "text", "type": "textarea", "label": "Summary" }
+  ],
+  "defaults": { "eyebrow": "Guide", "title": "Article title", "text": "What the reader will be able to do after this page." },
+  "defaultStyle": { "background": "default", "paddingY": "sm", "align": "left" }
+}

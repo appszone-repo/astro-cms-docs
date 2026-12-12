@@ -1,0 +1,109 @@
+{
+  "title": "Pages, header and theme",
+  "sections": [
+    {
+      "id": "s_05e211",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Edit your site",
+        "title": "Pages, header and theme",
+        "text": "Create pages and change what every page shares: header, footer, colors and fonts."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_34b793",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Create a page",
+        "body": "<p>In <strong>Pages</strong>, choose <strong>New page</strong>. Give it a title and a slug, and start blank or from a copy of another page. Use two dashes for a folder: <strong>services--web</strong> becomes /services/web.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "create-a-page"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_10d72d",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Two kinds of pages",
+        "body": "<ul><li><strong>Block pages</strong> are built from sections and can be edited completely in the visual editor.</li><li><strong>Code pages</strong> are written by a developer. You can edit their texts, links and images; the layout stays in code.</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "two-kinds-of-pages"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_ba3a60",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Globals",
+        "body": "<p><strong>Globals</strong> holds the site name, contact details, header and footer. Change them once and every page follows.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "globals"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_bdc520",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Theme",
+        "body": "<p><strong>Theme</strong> sets colors, fonts, corner radius and page width. Sections only use theme values, so one change updates the whole site.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "theme"
+          }
+        }
+      }
+    }
+  ]
+}

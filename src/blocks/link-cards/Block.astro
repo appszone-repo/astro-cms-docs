@@ -1,0 +1,21 @@
+---
+import type { BlockProps } from '../../cms/registry';
+
+const { cms } = Astro.props as BlockProps;
+const items = (cms.value('props.items') ?? []) as unknown[];
+---
+
+<h2 {...cms.field('props.title', 'text', { class: 'heading' })}>{cms.text('props.title')}</h2>
+<p {...cms.field('props.text', 'text', { class: 'lead max-w-2xl section-center:mx-auto' })}>{cms.text('props.text')}</p>
+<ul class="mt-8 grid gap-4 text-left sm:grid-cols-2 lg:grid-cols-3" {...cms.list('props.items')}>
+  {
+    items.map((_, i) => (
+      <li class="card relative transition-colors hover:border-primary" {...cms.item(i)}>
+        <a {...cms.field(`props.items.${i}.link`, 'link', { class: 'text-lg font-semibold after:absolute after:inset-0' })}>
+          <span data-cms-text>{cms.text(`props.items.${i}.link.text`)}</span>
+        </a>
+        <p {...cms.field(`props.items.${i}.text`, 'text', { class: 'mt-2 leading-relaxed text-muted' })}>{cms.text(`props.items.${i}.text`)}</p>
+      </li>
+    ))
+  }
+</ul>

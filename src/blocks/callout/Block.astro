@@ -1,0 +1,15 @@
+---
+import Icon from '../../cms/Icon.astro';
+import type { BlockProps } from '../../cms/registry';
+import { sanitizeRichText } from '../../cms/sanitize';
+
+const { cms } = Astro.props as BlockProps;
+---
+
+<div class="my-3 flex gap-4 rounded-theme border border-line bg-surface p-5 text-left" role="note">
+  <span class="mt-0.5 shrink-0 text-primary" {...cms.prop('props.icon')}><Icon name={cms.text('props.icon') || 'info'} class="size-5" /></span>
+  <div class="min-w-0">
+    <p {...cms.field('props.title', 'text', { class: 'mb-1 font-semibold' })}>{cms.text('props.title')}</p>
+    <div {...cms.field('props.body', 'richtext', { class: 'prose-cms' })} set:html={sanitizeRichText(cms.value('props.body'))} />
+  </div>
+</div>

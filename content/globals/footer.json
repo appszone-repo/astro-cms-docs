@@ -1,0 +1,77 @@
+{
+  "text": "Guides for editing, publishing and building websites with Astro CMS.",
+  "columns": [
+    {
+      "title": "Guides",
+      "links": [
+        {
+          "text": "How it works",
+          "href": "/introduction",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Set up a site",
+          "href": "/set-up-a-site",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Visual editor",
+          "href": "/visual-editor",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    },
+    {
+      "title": "Developers",
+      "links": [
+        {
+          "text": "Starter kit",
+          "href": "/starter-kit",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Add a block",
+          "href": "/add-a-block",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Install the admin",
+          "href": "/install-the-admin",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    },
+    {
+      "title": "Source",
+      "links": [
+        {
+          "text": "Starter kit",
+          "href": "https://github.com/appszone-repo/astro-cms-starter-kit",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "This site",
+          "href": "https://github.com/appszone-repo/astro-cms-docs",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "Astro CMS documentation"
+}

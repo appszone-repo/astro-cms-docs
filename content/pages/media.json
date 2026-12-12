@@ -1,0 +1,103 @@
+{
+  "title": "Media",
+  "sections": [
+    {
+      "id": "s_7837cc",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Edit your site",
+        "title": "Media",
+        "text": "Upload images, video, PDF and fonts once and use them on any page."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_c90c9c",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Upload and use files",
+        "body": "<p>Upload in <strong>Media</strong>, or pick an image directly from an image field in the editor. Files are stored in Cloudflare R2, not in your repository.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "upload-and-use-files"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_50e273",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Accepted files",
+        "body": "<ul><li>Images: JPG, PNG, GIF, WebP and AVIF</li><li>Video: MP4, WebM and MOV</li><li>PDF</li><li>Fonts: WOFF, WOFF2, TTF and OTF</li></ul><p>The limit is 10 MB for each file unless your administrator changed it. SVG is refused because it can contain scripts.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "accepted-files"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_3ac9f3",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Describe your images",
+        "body": "<p>Add alt text that says what the image shows. Screen readers and search engines use it.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "describe-your-images"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_d0614a",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "triangle-alert",
+        "title": "Deleting a file",
+        "body": "<p>The admin lists the pages that still use a file before you delete it. Those pages lose the image, and the deletion cannot be undone.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

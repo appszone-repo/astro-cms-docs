@@ -1,0 +1,131 @@
+{
+  "title": "SEO and structured data",
+  "sections": [
+    {
+      "id": "s_ef1a80",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Edit your site",
+        "title": "SEO and structured data",
+        "text": "Every page has its own title, description, sharing preview and structured data. Sensible values are filled in for you."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_030d34",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "What is automatic",
+        "body": "<p>The page title pattern, canonical address, Open Graph and Twitter tags and the default sharing image are generated. You only fill in what should be different.</p><p>Canonical and sharing addresses are only absolute when the site has a live URL. Without one, the sitemap is skipped too.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "what-is-automatic"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_4bbea8",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Which value wins",
+        "body": "<ol><li>A value you entered in the form</li><li>A tag you added to the head list</li><li>The automatic default</li></ol>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "which-value-wins"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_3afbe9",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Custom head tags",
+        "body": "<p>Paste complete tags into the head list, one element per entry: meta, link, script, style or noscript. Use <strong>Site SEO</strong> for tags that belong on every page. Authors cannot change head tags.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "custom-head-tags"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_fcda60",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Structured data",
+        "body": "<p><strong>Generate from page</strong> builds JSON-LD from the content, including FAQ data from the FAQ block. Review it, edit the JSON if needed, then use <strong>Test in Google</strong>.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "structured-data"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_943696",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Hide a page from search",
+        "body": "<p>Turn off indexing for the page. It gets a noindex tag and leaves the sitemap.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "hide-a-page-from-search"
+          }
+        }
+      }
+    }
+  ]
+}

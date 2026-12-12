@@ -1,0 +1,148 @@
+{
+  "title": "Starter kit",
+  "sections": [
+    {
+      "id": "s_860a1e",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Build with code",
+        "title": "Starter kit",
+        "text": "The Astro project behind every site. Use it through the admin or clone it and work locally."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_528f17",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Run it locally",
+        "body": "<p>You need a current Node.js 22 release or newer. The code is in <a href=\"https://github.com/appszone-repo/astro-cms-starter-kit\">astro-cms-starter-kit</a> on GitHub.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "run-it-locally"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_65b3b6",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Terminal",
+        "code": "git clone https://github.com/appszone-repo/astro-cms-starter-kit.git my-site\ncd my-site\nnpm install\nnpm run dev"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_0c15c6",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Where things are",
+        "body": "<p>The folders you will use most:</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "where-things-are"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_4cadc3",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Project",
+        "code": "cms.config.json        site name and address\ncontent/pages/         block pages, one JSON file each\ncontent/seo/           SEO of every page\ncontent/globals/       header, footer, theme, site-wide SEO\ncontent/data/          content of code pages\nsrc/blocks/            one folder per block\nsrc/pages/             routes and code pages\nsrc/cms/               CMS runtime (leave as it is)"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_60cdd9",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Check your work",
+        "body": "<p>Run both commands before you push. The same checks run on GitHub when CI is on.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "check-your-work"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_2deb8a",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Terminal",
+        "code": "npm run cms:check\nnpm run build"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_86fc54",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "lightbulb",
+        "title": "Working with a coding agent",
+        "body": "<p>The repository contains an AGENTS.md file with all rules. Agents that follow it produce pages that stay editable in the visual editor.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

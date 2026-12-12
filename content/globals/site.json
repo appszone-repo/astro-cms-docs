@@ -1,0 +1,24 @@
+{
+  "name": "Astro CMS Docs",
+  "tagline": "Documentation for Astro CMS",
+  "logo": {
+    "src": "/favicon.svg",
+    "alt": "",
+    "title": null,
+    "width": 32,
+    "height": 32,
+    "loading": "eager"
+  },
+  "email": "",
+  "phone": "",
+  "address": "",
+  "social": [
+    {
+      "text": "GitHub",
+      "href": "https://github.com/appszone-repo",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ]
+}

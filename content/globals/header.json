@@ -1,0 +1,32 @@
+{
+  "links": [
+    {
+      "text": "Guides",
+      "href": "/introduction",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Deploy",
+      "href": "/deploy-hosting-platform",
+      "target": null,
+      "rel": null,
+      "title": null
+    },
+    {
+      "text": "Developers",
+      "href": "/starter-kit",
+      "target": null,
+      "rel": null,
+      "title": null
+    }
+  ],
+  "cta": {
+    "text": "Get the starter kit",
+    "href": "https://github.com/appszone-repo/astro-cms-starter-kit",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

@@ -1,0 +1,10 @@
+---
+import type { BlockProps } from '../../cms/registry';
+
+const { cms } = Astro.props as BlockProps;
+---
+
+<figure class="my-3 overflow-hidden rounded-theme bg-fg text-left text-bg">
+  <figcaption {...cms.field('props.title', 'text', { class: 'border-b border-bg/15 px-4 py-2 text-sm text-bg/70' })}>{cms.text('props.title')}</figcaption>
+  <pre class="overflow-x-auto p-4 text-sm leading-relaxed" tabindex="0"><code {...cms.field('props.code', 'text', { class: 'font-mono whitespace-pre' })}>{cms.text('props.code')}</code></pre>
+</figure>

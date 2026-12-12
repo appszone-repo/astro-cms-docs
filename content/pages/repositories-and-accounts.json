@@ -1,0 +1,153 @@
+{
+  "title": "Repositories and GitHub accounts",
+  "sections": [
+    {
+      "id": "s_ea7e79",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Run the admin",
+        "title": "Repositories and GitHub accounts",
+        "text": "Why a repository can be taken, what others can see, and how to reconnect or start over."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_efe653",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "One repository, one site",
+        "body": "<p>A repository can belong to only one site, because two sites would overwrite each other. A repository that is in use shows <strong>Used by another account</strong>.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "one-repository-one-site"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_49aa4b",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Sharing a GitHub account",
+        "body": "<p>Several admins can connect the same GitHub account, for example an agency account. Each has a separate sign-in, so disconnecting one does not affect the others.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "sharing-a-github-account"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_6e1572",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "What another admin can see",
+        "body": "<p>Someone whose GitHub sign-in can already see your repository can look up the site name, the admin’s name, a partly hidden email address and whether the site is live. Pages, drafts and settings stay private.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "what-another-admin-can-see"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_58cf11",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "A repository is missing from the list",
+        "body": "<p>Choose <strong>Manage access</strong> next to the account, select the repository on GitHub and save. The list refreshes when you come back.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "a-repository-is-missing-from-the-list"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_ad07e9",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "GitHub sign-in expired",
+        "body": "<p>Choose <strong>Reconnect GitHub</strong> in the banner. You return to the same page and your drafts are kept.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "github-sign-in-expired"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_7a5887",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "Start over",
+        "body": "<p><strong>Reset site</strong> in Settings clears the site from the admin, including drafts, and starts setup again. The repository and the live website are not changed. You can choose whether uploaded media files are deleted as well.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "start-over"
+          }
+        }
+      }
+    }
+  ]
+}

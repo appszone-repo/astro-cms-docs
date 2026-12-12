@@ -1,0 +1,176 @@
+{
+  "title": "Install on cPanel",
+  "sections": [
+    {
+      "id": "s_66378e",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Run the admin",
+        "title": "Install on cPanel",
+        "text": "Build on your computer, upload the result and run a few commands on the server."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_7b2ec8",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "1. Check the server",
+        "body": "<p>Select PHP 8.3 or newer with the extensions curl, mbstring, openssl, pdo_mysql, fileinfo, dom and intl. Create a MySQL database and enable HTTPS.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "1-check-the-server"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_bd4b96",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "2. Build on your computer",
+        "body": "<p>The server does not need Node.js.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "2-build-on-your-computer"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_d642cc",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Terminal",
+        "code": "composer install --no-dev --optimize-autoloader\nnpm ci && npm run build"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_a9e3d1",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "3. Upload",
+        "body": "<p>Upload everything except node_modules, tests, .env and database/database.sqlite. Make sure public/build and resources/site-template are included. Point the domain’s document root at the <strong>public</strong> folder.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "3-upload"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_a55655",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "4. Configure",
+        "body": "<p>Create .env on the server with your database and R2 values, and at least:</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "4-configure"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_674213",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": ".env",
+        "code": "APP_ENV=production\nAPP_DEBUG=false\nAPP_URL=https://admin.example.com\nDB_CONNECTION=mysql\nSESSION_SECURE_COOKIE=true\nQUEUE_CONNECTION=sync"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_8e3619",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "5. Finish on the server",
+        "body": "<p>Generate the key only the first time. The storage and bootstrap/cache folders must be writable.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "5-finish-on-the-server"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_74bf22",
+      "type": "code",
+      "variant": "default",
+      "props": {
+        "title": "Terminal",
+        "code": "php artisan key:generate\nphp artisan migrate --force\nphp artisan cms:create-super-admin\nphp artisan optimize"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}

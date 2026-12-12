@@ -1,0 +1,103 @@
+{
+  "title": "Shared hosting (FTP)",
+  "sections": [
+    {
+      "id": "s_1a96aa",
+      "type": "doc-header",
+      "variant": "default",
+      "props": {
+        "eyebrow": "Put it online",
+        "title": "Shared hosting (FTP)",
+        "text": "GitHub Actions builds the site and uploads the files that changed. Suitable for cPanel and similar hosting."
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      }
+    },
+    {
+      "id": "s_47298c",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "1. Choose FTP / FTPS in the admin",
+        "body": "<p>The admin shows the workflow before it is committed. You can keep it as it is.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "1-choose-ftp-ftps-in-the-admin"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_a23568",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "2. Add the secrets",
+        "body": "<p>In the repository on GitHub, open <strong>Settings</strong>, then <strong>Secrets and variables</strong>, then <strong>Actions</strong>. Add:</p><ul><li><strong>FTP_SERVER</strong>: FTP host name</li><li><strong>FTP_USERNAME</strong> and <strong>FTP_PASSWORD</strong></li><li><strong>FTP_SERVER_DIR</strong>: the web root as that user sees it, ending with a slash, for example public_html/</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "2-add-the-secrets"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_900996",
+      "type": "rich-text",
+      "variant": "default",
+      "props": {
+        "title": "3. Add the variables",
+        "body": "<ul><li><strong>SITE_URL</strong>: public address of the site</li><li><strong>CMS_ADMIN_ORIGINS</strong>: address of your admin</li><li><strong>FTP_PROTOCOL</strong>: ftps by default; also ftp or ftps-legacy</li></ul>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "sm",
+        "align": "left",
+        "hideOn": []
+      },
+      "elements": {
+        "props.title": {
+          "attrs": {
+            "id": "3-add-the-variables"
+          }
+        }
+      }
+    },
+    {
+      "id": "s_8d1575",
+      "type": "callout",
+      "variant": "default",
+      "props": {
+        "icon": "triangle-alert",
+        "title": "Prefer FTPS",
+        "body": "<p>Plain FTP sends the password unencrypted. Use it only if your host offers nothing else.</p>"
+      },
+      "style": {
+        "background": "default",
+        "paddingY": "none",
+        "align": "left",
+        "hideOn": []
+      }
+    }
+  ]
+}
